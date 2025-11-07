@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+    width: 90%;
+    max-width: 400px;
+}
+
+.neon-text {
+    font-size: 3rem;
+    color: black;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+    margin-bottom: 30px;
+}
+
+.calculator input {
+    display: block;
+    width: 90%;
+    padding: 15px;
+    margin: 15px auto;
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    background: transparent;
+    color: #0ff;
+    font-size: 1.2rem;
+    text-align: center;
+    outline: none;
+}
+
+.calculator button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 600;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: #0ff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+    width: 50%;
+    max-width: 200px;
+    transition: transform 0.2s;
+}
+
+.calculator button:hover {
+    transform: scale(1.05);
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff;
+    }
+    50% {
+        text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff, 0 0 50px #0ff;
+    }
+}
+
+#result.glow {
+    animation: glow 1s ease-in-out;
+}
+
+@media (max-width: 480px) {
+    .neon-text {
+        font-size: 2rem;
+    }
+    .calculator input {
+        font-size: 1rem;
+        padding: 12px;
+    }
+    .calculator button {
+        font-size: 1rem;
+        padding: 12px 20px;
+        width: 70%;
+    }
+    #result {
+        font-size: 1.2rem;
+    }
+}
